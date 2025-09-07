@@ -1,4 +1,4 @@
-const apiKey = 'ccd480c2e92a60e30dd57b07ecc38db6'; // Replace with your OpenWeatherMap API key
+const apiKey = 'e1a7df6e08dd756d0d06036c12b5663d'; 
 
 function getWeather() {
   const city = document.getElementById('cityInput').value.trim();
